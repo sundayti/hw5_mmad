@@ -1,0 +1,16 @@
+document_id,entity,gold_answer,doc_len_words,logreg_pred,linearsvc_pred,nb_pred,deepseek_pred
+ru-01,Theresa May,PER,16,PER,PER,EVT,PER
+ru-02,Boris Johnson,PER,14,PER,PER,PER,PER
+ru-03,Michel Barnier,PER,13,PER,PER,PER,PER
+ru-04,Conservative Party,ORG,12,ORG,ORG,ORG,ORG
+ru-05,European Union,ORG,10,ORG,ORG,ORG,ORG
+ru-06,House of Commons,ORG,9,LOC,LOC,LOC,ORG
+ru-07,London,LOC,13,PRO,PRO,PRO,LOC
+ru-08,Brussels,LOC,9,LOC,LOC,LOC,LOC
+ru-09,Ireland,LOC,12,LOC,LOC,LOC,LOC
+ru-10,Brexit,EVT,9,EVT,EVT,EVT,EVT
+ru-11,Article 50,EVT,11,EVT,EVT,EVT,PRO
+ru-12,referendum,EVT,11,EVT,EVT,EVT,EVT
+ru-13,Chequers plan,PRO,11,PRO,PRO,PRO,PRO
+ru-14,Irish backstop,PRO,8,PRO,PRO,PRO,PRO
+ru-15,transition period deal,PRO,8,EVT,EVT,EVT,PRO
